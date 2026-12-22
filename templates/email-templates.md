@@ -2,6 +2,7 @@
 
 占位符：`{{brand}}` 品牌、`{{product}}` 产品、`{{whatsapp}}` WhatsApp号码、`[Creator Name]` 达人ID、`[Link]` 视频链接。
 通用规则：一封一封单独发，不群发不 CC/BCC；每封发完在「已发送」核对；无公开邮箱不发邮件，进私信清单。
+流程是循环的：同意寄样(A)→运单(B)→到达卖点(C)→发视频则投流码+优化方案(D)；没发视频则催促(E)→发了回到 D、没发换语气再催(E2，之后每轮换说法)，直到发视频。
 
 ## 模板 A：同意寄样
 
@@ -108,7 +109,7 @@ Best,
 
 {{bonus_block}}（首次讨码时附，方案邮件里不要重复）
 
-## 模板 E：催促视频（卖点后超一周未发，只发一次）
+## 模板 E：催促视频（卖点后超一周未发，第一轮催促）
 
 主题：`Quick Check-In on Your Video 😊`
 附件：三钩子 Brief PDF。
@@ -132,6 +133,27 @@ Thanks again for your time and effort. We truly appreciate your collaboration an
 Best,
 {{brand}} Creator Team
 
+
+## 模板 E2：换语气再催（催过仍未发时用，不重复模板 E）
+
+主题：`No Rush — Just Checking In 💛`（或换一个轻松主题，不要和上一封同主题连发）
+语气：更轻松、关心式。先关心是不是忙/遇到困难，降低压力；给一个新角度或最省事的拍法（比如 15 秒随手拍、不用露脸口播）；明确说有困难可以商量延期。不要重复模板 E 的奖金块和模板推销，不要催命式连发——和上一封至少隔约定天数。第三次及以后继续换说法（换角度、换钩子建议），每轮语气都不同，轮次记进跟踪表。一旦达人发视频，立刻停催，转模板 D 投流码+优化方案。
+
+Hi [Creator Name],
+
+Just floating this back to the top of your inbox — no pressure at all! 💛
+
+Life gets busy, so if filming has slipped down the list, we totally get it. If anything about the {{product}} isn't working for you, or you need a different angle, just tell us — we're happy to help brainstorm.
+
+If it's easier, even a super simple 15-second clip works: show yourself using it, one honest line about how it feels, done. No script needed.
+
+And if you need a bit more time, that's fine too — just let us know roughly when might work for you.
+
+Whenever your video is live, send us the link and the Spark Ads authorization code and we'll boost it for you. Thanks again for being part of this!
+
+Best,
+{{brand}} Creator Team
+
 ## 阶梯奖金块 {{bonus_block}}（数字按自己政策改）
 
 💵 Extra cash bonuses:
@@ -142,6 +164,6 @@ Best,
 
 出单达标达人单独发感谢+奖金邮件：主题 `Thank You for Your {{brand}} Orders + Tiered Bonus`，正文诚意版（新品优先寄样、视频优先投流），**不让达人邮件发收款方式**，引导加 WhatsApp {{whatsapp}} 并发 TikTok 用户名，打款在 WhatsApp 谈。佣金/奖金政策没确认的产品不要写。
 
-## 优化方案模板（阶段 6）
+## 优化方案模板（发视频后与投流码合并发，见模板 D）
 
 Hi [Creator Name], thank you so much for your video — {{specific_praise}}. This is the video I'm talking about: [Link] {{point_by_point: hook / explanation / demo / numbers / CTA, each with what to change and why it helps orders}} Would you be open to filming one more version? {{concrete_steps}} We'd love to boost it — thank you again!
